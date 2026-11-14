@@ -4,7 +4,7 @@
 # Homepage:      https://github.com/stonecrusher/filterlists-pihole/
 # License:       Taken from https://www.watchlist-internet.at/unserioese-webseiten/
 # Redirect:      https://raw.githubusercontent.com/stonecrusher/filterlists-pihole/master/watchlist-internet-ph.txt
-# Last updated:  2026-11-07
+# Last updated:  2026-11-14
 
 #--- Gesamtliste aller Kategorien ---#
 # (Betrügerische Online-Shops, Problematische Online-Shops,
@@ -93,6 +93,7 @@
 24usefultoolsstore.com
 273cechicomp.makuma.eu
 2bgreen.at
+2jkronen.com
 2pharmaceuticals.de
 2rader.com
 2smart4me.de
@@ -820,6 +821,7 @@ aldoschuhegermany.com
 alea-mode.com
 alebikeonsale.com
 aleefai.com
+aleganteinrichten.com
 alessistore.com
 alessoria.de
 alexander-veyron.de
@@ -1043,6 +1045,7 @@ alpenlinie.at
 alpenmode.com
 alpennord.de
 alpenpellets.pro
+alpenpetcare.com
 alpenrose-mode.com
 alpenroute36.com
 alpentrailschuhe.myshoplaza.com
@@ -1143,6 +1146,7 @@ alvaxi.com
 alvexo-data.com
 alwaysstars.com
 alyatransports.com
+alzeria.com
 am-arbeitsmodo.shop
 amadeoh.at
 amadeus-markets.com
@@ -1185,6 +1189,7 @@ ambesonnehome.com
 ambestenzuhause.com
 ambia-beleuchtung.de
 ambian.top
+ambianna-direkt.de
 ambileds.de
 ambioza.de
 ambitbio.com
@@ -1435,7 +1440,6 @@ ankarkraut.com
 ankeir.com
 ankelinerherz.com
 ankerflowtech.shop
-ankerherz.de
 ankerkrautde.shop
 ankirkiraot.shop
 ankle-boots-store.com
@@ -1529,10 +1533,13 @@ anttitepponen.com
 antyear.com
 anuraclo.com
 anwaelte-brinkmann.de
+anwaelte-himmel.net
+anwalt-fink.net
 anwalt-rieger.de
 anwalt-sirrenberg.com
 anwaltskanzlei-brust.de
 anwaltskanzlei-ganzer.de
+anwaltskanzlei-kuder.de
 anworlk.shop
 anxiair.xyz
 any-estates.com
@@ -1816,6 +1823,7 @@ arisedot.com
 aristick.de
 arithmeticn.com
 aritziadeutschlands.com
+aritziait.it
 ariyanne.de
 arjav-bids.com
 ark-funds.com
@@ -1849,6 +1857,7 @@ arnold-steimle.de
 arnoldswelpenhaus.com
 arnoldwelpenhaus.com
 arnstadter-einkauf.de
+aromahausnord.shop
 aromaticoshop.com
 aromaziog.shop
 aron-handel.de
@@ -2086,10 +2095,17 @@ asuleas.com
 asvgu.at
 at-elektrohaus.com
 at-gruppo24.com
+at-klimabonus.com
+at-klimabonus.net
+at-niederoesterreich.at
+at-oesterreich.at
 at-paylivery.shop
+at-salzburg.at
 at-setrafimoney.org
+at-tirol.at
 at-upwork.site
 at.alpine-point.com
+at.calm-nebula.com
 at.collectory.se
 at.curalise.com
 at.eeelgnte.shop
@@ -2118,6 +2134,7 @@ at.trabajo.org
 at.ultimate-gainz.com
 at.vbrcw.shop
 at.wloom.com
+at1.andkea.com
 at1075.wedqc.shop
 at9.ketonaktiv.com
 ataraxy.bike
@@ -2126,7 +2143,6 @@ ataspec.org
 atbh.toygzv.shop
 atdasjournal.com
 ateamtrend.com
-atelier-atypique.fr
 atelier-boehm.de
 atelier-romand.com
 atelier-schnelle.com
@@ -2226,6 +2242,7 @@ audio-seleccio.com
 audioalltagsmart.com
 audiogeraterabatt.com
 audiokissen.de
+audiokopfhoererhof.shop
 audiomachinery.de
 audiwa.de
 auer-bregenz.at
@@ -2311,6 +2328,7 @@ austriaroad.shop
 austropoole.shop
 ausverkauf-ch.com
 ausverkaufreich.com
+auswahlkleiderschrank.com
 aut.grandado.com
 aut.oanrp.shop
 autfot.shop
@@ -2573,6 +2591,7 @@ azeluna.com
 azerellia.shop
 azestcorner.co
 azh.hjklgf.tk
+azhander.com
 azkastores.com
 aztitanium.com
 aztradeoption.com
@@ -2617,6 +2636,7 @@ babycarriagemall.com
 babychamp-handel.de
 babyfuxde.shop
 babygluckde.com
+babyglueck.shop
 babyglueckshop.com
 babygolde.shop
 babyharrisproductions.com
@@ -3796,6 +3816,7 @@ bienenstock-potsdam.com
 bienll.de
 biensmix.com
 bier-systeme.com
+bieralps.com
 bierbrausetportal.com
 bierechind.com
 biergenusswel.com
@@ -3899,6 +3920,7 @@ bikesecke.com
 bikesecke.de
 bikesenjoy.com
 bikesequipment.com
+bikesexpert-de.com
 bikesexpert.shop
 bikesget.com
 bikeshockabsorberde.com
@@ -4013,7 +4035,6 @@ biogts.top
 bioherby.de
 biohofer.de
 biohortverkauf.com
-biohy.fr
 bioinsol.shop
 biojess.shop
 biokinz.shop
@@ -4360,6 +4381,7 @@ bmf-gv-finanzonline.titanschrauben.info
 bmfflnanzonline.net
 bmfflnanzonlinegv.at
 bmfflnanzonlinegv.net
+bmfgvflnanzonline.org
 bmgebaeudereinigung.de
 bmgvinyl.shop
 bmieco.com
@@ -4368,6 +4390,7 @@ bmpharmacyofficial.com
 bmrbhf.shop
 bms-promaschinen.com
 bmsorganicp.com
+bmwadvent.com
 bmwmotorcycles-eu.com
 bmwmt2025mall.sa.com
 bmwmt2026online.com
@@ -4508,6 +4531,7 @@ bootmuck.com
 bootovia.com
 bootsangelnde.com
 bootsausruestungshop.com
+bootsausrustung.com
 bootsclearanus.com
 bootsde.com
 bootseur.com
@@ -4519,7 +4543,6 @@ bootsschuheshop.com
 booxfritz.de
 booxshop.de
 boozstoreyshop.com
-boozyshop.com
 bopsiz.store
 borcons.de
 bordcltiat.net
@@ -4590,6 +4613,7 @@ boutiquebg.com
 boutiquedesirtsmartiaux.com
 boutiqueducordonnier.shop
 boutiquehommes.com
+boutiqueinsel.de
 boutiquenewbike.com
 boutiqueoutletvans.com
 boutiquesmodisho.com
@@ -4619,6 +4643,7 @@ boxinggloveonsaledis.com
 boxinghobbybase.com
 boxingonsaleus.com
 boxingsalehot.com
+boxklimade.com
 boxsportversand.de
 boxtrail.de
 boxx-container.com
@@ -4703,6 +4728,7 @@ brautkleidersales.com
 brava-berlin.de
 bravedrawer.com
 bravefearless.com
+bravora-at.com
 brawlstars.store
 braxzt.com
 brazillo.store
@@ -4741,6 +4767,7 @@ brennholz-conrady.com
 brennholz-de.com
 brennholz-direkt-de.com
 brennholz-emil.de
+brennholz-escher.de
 brennholz-geschaft.com
 brennholz-goignerog.at
 brennholz-hans.de
@@ -4777,6 +4804,7 @@ brennholzschommer.de
 brennholzstore.de
 brennholzullrich.com
 brennholzverkaufer.com
+brennholzverkaufhoffmann.de
 brennholzvidos.at
 brennholzwerner.de
 brennholzwidmann.de
@@ -5265,6 +5293,7 @@ c-and-a.store
 c-apotheke.de
 c-t-s-logistics.com
 c-und-a-austria.com
+c0inex.com
 c21watches.com
 ca.carlottatortorella.com
 ca.lindseytennant.com
@@ -6282,6 +6311,7 @@ cjudelo.shop
 cjuuri.shop
 cjyckgpp.shop
 ck-trans.com
+ckchauffage.com
 ckerezltd.com
 ckilla.com
 ckitabwalah.shop
@@ -6393,6 +6423,7 @@ cleoberlin.de
 cleoc.at
 clerofy.pics
 cleudiaandjulia.com
+cleverfixertools.com
 clevoire.com
 clexperts.biz
 clianpoint.com
@@ -6520,6 +6551,7 @@ clubocean.co
 clubofzodiac.com
 clubsoundradio.de
 clurophillashop.com
+cluud7.com
 cluxurybag.com
 clydekids.shop
 cmctradingeu.com
@@ -6821,6 +6853,7 @@ consultist-germany.com
 consumptione.com
 contacthunt.io
 contacttain.com
+containerbasise.com
 containerbewegen.com
 containercargo.shop
 containercompany.shop
@@ -6861,6 +6894,7 @@ convertquick.net
 conymonika.de
 conywelpen.de
 coodec.com
+coodoostore.shop
 coofindy.com
 coogle.at
 cooho.de
@@ -6914,6 +6948,7 @@ coralcoveswim.com
 cordes-reifenversand.com
 cordreelprada.com
 cordydonyfashion.shop
+core-tcg.com
 coreburgg.shop
 coreex.ch
 coregarment.com
@@ -7398,6 +7433,7 @@ cydertlinder.com
 cyjumay.shop
 cymgrup.com
 cyno-sainti.ch
+cynthiawelpen.de
 cyprus.gluconol-capsules.com
 cyrarise.com
 cyrcoins.com
@@ -7429,6 +7465,7 @@ dach-regin.de
 dachdecker-otto.de
 dachfensterwartung.de
 dachlust.com
+dachpavillon.com
 dachprode.shop
 dachsonne.com
 dachtraegeronline.com
@@ -7464,6 +7501,7 @@ dailysportsgolf.com
 dailystuffstore.com
 dailywatchdepot.com
 dailywireix.info
+dailyworkouts.de
 dainelybelt.net
 dakano.de
 dakineskis.com
@@ -7479,7 +7517,6 @@ dalnicka.cz
 dam-autoshop.com
 damastmessor-shop.shop
 damastop.shop
-damastshop.de
 damatro.com
 damco-logistics.com
 damco-ltd.com
@@ -7596,6 +7633,8 @@ dataette.top
 datafic.xyz
 dataviews.top
 dateideen.at
+daten-verifizieren.net
+daten-verifizierung.net
 datenfin.de
 dating.com
 datinted.com
@@ -7628,6 +7667,7 @@ daypacksonstore.com
 dayswithg.com
 daytee.de
 daytradinginstitutionpro.com
+daytripsaustria.com
 dayty.xyz
 dazalle.com
 dbackdrop.de
@@ -7686,6 +7726,7 @@ de-napoleon.com
 de-noroki.com
 de-on.shop
 de-orion.site
+de-ostsee.de
 de-outdoor.com
 de-rimowa.shop
 de-schmuckens.com
@@ -7769,6 +7810,7 @@ de.spsfurntiure.com
 de.stantph.shop
 de.sternenladen.de
 de.storesonline2021.ru
+de.strongergum.com
 de.tesup.com
 de.thereverselookup.com
 de.topps.com
@@ -7844,6 +7886,7 @@ deautorabatt.com
 deautoteileelopo.shop
 debakker.shop
 debasketball.com
+debayern.de
 debbiebateh.com
 debbiedewey.com
 debenestores.com
@@ -8421,6 +8464,7 @@ didaloconsulting.com
 didebakker.com
 didiasd.com
 didikkirwanto.com
+die-aktivkiste.vercel.app
 die-garten-meister.de
 die-hoegers.de
 die-wunschkistore.com
@@ -8718,6 +8762,7 @@ dliteshoeshop.de
 dlowiegfashion.shop
 dlqwktqo.shop
 dly-home.com
+dm-bauhandel.de
 dm-supermall.com
 dm-vip.com
 dmarketsale.com
@@ -9178,6 +9223,7 @@ dulcine.de
 dulontransport.com
 dumara-reifen.com
 dumbbell-fitness.de
+dumbbellfitlab.com
 dumelt.de
 dumstylu.com
 dunancia.de
@@ -9260,7 +9306,6 @@ dynamictrevion.com
 dynamodeal.de
 dynamorad.com
 dynoscooterde.shop
-dynveo.fr
 dyshopvip.com
 dyson-de.de
 dyynnafitsale.shop
@@ -9278,6 +9323,7 @@ e-bikezubehorrabatt.com
 e-designworks.de
 e-fahrrader.de
 e-fahrrader.store
+e-fahrradladen.shop
 e-fahrradrabatt.com
 e-finanzmarket.com
 e-fliteshop.com
@@ -9656,6 +9702,7 @@ eisenwarensale-shop.com
 eishockeyangebot.com
 eisner-kollegen.de
 eisuw.com
+eiswerk.shop
 eithermart.top
 ejakojast.shop
 ejectstalkn.com
@@ -9825,6 +9872,7 @@ elementaryt.com
 elementiporta.com
 elenawagner.shop
 elenawelpen.de
+elendro.com
 eleonornymoen.com
 elevateclimbing.com
 elevateshoes.de
@@ -9922,6 +9970,7 @@ elottobuddy.com
 eloyguerra.com
 elpensattel.com
 elress.xyz
+elsaberlin.com
 elsas-schmuckatelier.com
 elsemann-baustoffhandel.de
 elsgroup.net
@@ -10078,6 +10127,7 @@ engelhardt-ses.de
 engeliebe.de
 engelke-reifen.com
 engels-mode.com
+engelsparfumerie.de
 engelspellets.com
 engelswelpenhaus.de
 engineapp.sbs
@@ -10162,6 +10212,7 @@ envystylzde.shop
 enxtcv.shop
 enzomartini.de
 enzomorelli.de
+eofem.shop
 eolatetuko.shop
 eolia-stores.shop
 eonfx.shop
@@ -10414,6 +10465,7 @@ etransit.top
 etrooppisode.com
 etskom.com
 etsyhouselife.shop
+etvgozkl.shop
 eu-6079461275-property.homes
 eu-arcteryx.com
 eu-area.com
@@ -10477,6 +10529,7 @@ euoneill.de
 euortovox.shop
 euoutletsshoesonline.com
 euoutletstores.com
+euparidystore.com
 euphoriavow.shop
 eupills.com
 euprofits.com
@@ -10615,6 +10668,7 @@ everyswimsuit.com
 everythingnecessary.co
 evewebster.com
 evh.cc
+evignettes.plus
 evinjeta-slovenia.listocar.com
 eviox24.com
 eviox24.de
@@ -10687,6 +10741,7 @@ exner-kollegen.net
 exobaustoffe.de
 exotekracingparts.com
 exotekracingrc.com
+exotengartenzwenkau.de
 exotic-kiss.com
 exoticappearance.com
 exoticcatravels.com
@@ -10796,6 +10851,7 @@ fabtechfire.com
 fabtoulouse.at
 fabulaberlin.com
 fabulous-child.com
+fabuluxe.at
 faccelove.de
 facebestsell.xyz
 facebystore.xyz
@@ -10890,6 +10946,7 @@ fahrradneu-de.com
 fahrradneuheiten.com
 fahrradnukeproof.de
 fahrrado.com
+fahrradpack.com
 fahrradprodukt.com
 fahrradpumpende.com
 fahrradpunkt.com
@@ -11250,6 +11307,7 @@ favsouls.com
 faymoon.com
 fazella.de
 fb.goldengoosefan.com
+fbhqaudi.shop
 fbmf-b391022.su
 fboxkpec.veseleusi.cz
 fbsmen.com
@@ -11290,6 +11348,7 @@ feiautumn.top
 feierdeinlebenplus.com
 feilerelektro.com
 feine-pfoto.shop
+feinehundemode.shop
 feinelebensmittel.com
 feinkaufshop.com
 feinkleidung.com
@@ -11340,8 +11399,10 @@ femalenice.com
 femaleswimsuit.com
 femellelingerie.com
 femiera.de
+femipore.de
 femmefrei.de
 femmehaus.de
+femmelife.de
 fendange.shop
 fenderprofilleisten.com
 fendiz.com
@@ -11369,6 +11430,8 @@ ferienhaeuser-porec.de
 ferienhaus-chalets.com
 ferienhaus-check.com
 ferienhaus-gertrud.at
+ferienhaus-reise.com
+ferienhaus-reisen.com
 ferienhausexperten.co
 ferienhauspartner.co
 ferienpartner.co
@@ -11758,6 +11821,7 @@ fitnessapotheke.nl
 fitnessbezogen.com
 fitnessequipmentsale.store
 fitnessequipmentstore.store
+fitnessgewicht.com
 fitnessgymtools.com
 fitnessrb.com
 fitnessstilcom.com
@@ -11951,10 +12015,12 @@ fluffnestly.de
 fluffypawz.de
 flug-sicht.de
 flugelweich.com
+flughafen-taxi-wien.net
 fluidfrerides.shop
 flurdieleart.com
 flurivadom.com
 flutterone.cz
+fluwdown.com
 flwoertime.de
 fly-ec135.de
 fly6amig2.skin
@@ -12223,6 +12289,7 @@ frankfurt-outlet.com
 frankfurteintrachtshop.com
 frankfurter-baumaschinen-anhaenger-gmbh.de
 frankfurtmodehaus.de
+frankfurtstil.com
 frankiemakeupartist.com
 frankiesdubai.com
 franklinhome.shop
@@ -12320,6 +12387,7 @@ freshlookformen.com
 freshlykueche.de
 freshmarkt24.com
 freshwitersystems.com
+freslivo.shop
 freslona.shop
 fressnapfs.shop
 fressnapwindhundde.com
@@ -12353,6 +12421,7 @@ friedaskitchen.de
 friedberg-mode.de
 friedrich-modehaus.de
 friedrich-motorenundersatzteile.de
+friedrichshain-recht.de
 frieezie.com
 friendlyk.com
 friescandy.com
@@ -12375,6 +12444,7 @@ fritzifrischde.shop
 fritzo.shop
 fritzsche-autoreifen.com
 fritzsche-reifenhandel.shop
+fritzzwiener.de
 frivaldo.shop
 frivaldode.shop
 friwl.mega-preise.com
@@ -12476,6 +12546,7 @@ funluluu.com
 funnel.gluckaro.de
 funnel.kolibrin.de
 funnel.sakerwerkzeuge.de
+funnel.testora.space
 funnyhas.com
 funprime.store
 funshy.world
@@ -12855,6 +12926,7 @@ ganschowg.com
 ganso.shop
 gantcliver.com
 ganti-mode.de
+gantosterreich.co.at
 gantvogue.com
 gantvogueus.com
 ganz24depot.com
@@ -12970,6 +13042,7 @@ gartenmaschinen24.de
 gartenmaschinenzubehor.com
 gartenmaxe.de
 gartenmoebel-wohnen.com
+gartenmoebelwebshop.de
 gartenmoebelwelt.com
 gartenmotorgerate.com
 gartenobstshop.com
@@ -13005,6 +13078,7 @@ gartentischede.com
 gartentor.shop
 gartentraktor.com
 gartentrend.shop
+gartenundhausmeisterservice.de
 gartenundwerkzeug.com
 gartenweltdeutsch.com
 gartenwerkzeugeprofi.com
@@ -13069,6 +13143,7 @@ gdbois.com
 gddeal.life
 gdeepsea.com
 gdetivtope.com
+gdjgmdms.shop
 gdjllee.shop
 ge-partner.at
 ge.thebloomcar.com
@@ -13152,6 +13227,7 @@ geniusfrank.website
 geniusfxmaket.com
 gennarodeluca.com
 gennyfashion.com
+genossenschafts-treuhand-gmbh.de
 genova-shop.de
 genpacth.com
 genpacthq.com
@@ -13216,6 +13292,7 @@ gerbejai.net
 gerda-weiss.at
 gerdavanrijnberk.com
 gerhard-griessler.at
+geri-activitys.netlify.app
 geri-fashion.company.site
 gerloff-partner.com
 gerloffrancis.com
@@ -13270,6 +13347,7 @@ gesichtsockende.shop
 gesichtsreinigungnachtpflege.com
 gestuzclothing.com
 gesuender-im-leben.com
+gesund-kaufen.com
 gesund-wachsen.com
 gesund.world
 gesunde-lebensweise.com
@@ -13489,12 +13567,12 @@ ginnymiser.com
 ginsengrai.top
 ginussland.com
 ginvest.pro
-gioielleriapacelli.it
 giontex.shop
 giorgiobossi.de
 giorode.shop
 giotagartenarbeit.com
 giovannigruppe.de
+gipfel-outdoor.com
 gipfelfreund.de
 girdinenbox.com
 girl-world.site
@@ -13591,10 +13669,12 @@ glenkbaustoffe.com
 glennauto.shop
 gletta.com
 gleuelspd.de
+glevaraa.com
 gliacy.top
 gligantco.shop
 glindo.de
 gling-misu.de
+glinterra.de
 glintunfold.com
 glitzce.com
 glitzermoment.com
@@ -13626,6 +13706,7 @@ globaltradingmarket.io
 globalvacuumde.shop
 globeschuheonlineshop.at
 globetrotterde.com
+globetrotterdeu.com
 globetrotteroutlet.de
 globexlevallc.com
 globior.com
@@ -13659,6 +13740,7 @@ glowyplant.de
 glowzonevip.com
 glozerscamera.shop
 glpura.com
+gls-treuhandstelle.de
 glsiwod.shop
 glucavit.com
 gluckaro.de
@@ -13679,6 +13761,7 @@ glurvextopin-official.com
 glurvextopin.at
 gluschwein.de
 glutadrops.com
+glutbar.de
 glytchf.com
 gm-portal.co
 gm.lightinthebox.com
@@ -13761,6 +13844,7 @@ golden-goose.at
 golden-outlet.de
 golden-re.com
 golden-watch.shop
+goldenage-trading.com
 goldenbayboutiques.com
 goldencurrencies.trade
 goldenelemento.shop
@@ -14440,6 +14524,7 @@ hahn-autoreifen.shop
 hahncontainer.de
 haidyjameson.com
 haifrisrr.com
+hain-ferien.de
 haiolla.com
 hair-oil.store
 hairandbath.xyz
@@ -14468,6 +14553,7 @@ haller-elektro.com
 hallfua.store
 hallfurnitures.com
 hallobh.de
+hallofitness.de
 hallokindershop.shop
 hallolacheln.de
 hallomayer.at
@@ -14610,6 +14696,7 @@ hansapepper.com
 hansatraileranhanger-de.com
 hanscompanies.com
 hanse-bird.de
+hanse-treuhand.com
 hanseatischercontainerservicegmbh.de
 hansen-mode.com
 hansen-reifenhandel.com
@@ -14621,6 +14708,7 @@ hansholzmotor.de
 hanshu-posthouse.com
 hanskatzchensheim.com
 hansrasenmaher.com
+hantelsetkurz.com
 hanwag--schuhe.com
 hanwagdeutschland.com
 hanwagfabrikverkauf.com
@@ -14946,6 +15034,7 @@ heimde24.com
 heimdekoration.com
 heimeligwohner.de
 heimfroh.com
+heimfunk.shop
 heimgruee.com
 heimgrueen.com
 heimguts.shop
@@ -15026,6 +15115,7 @@ heizoel-genial.com
 heizoel-held.de
 heizoel-liefern.de
 heizoel-marke.de
+heizoel-online.com
 heizoel-onlinekauf.com
 heizoel-premium.de
 heizoel-profi.com
@@ -15051,6 +15141,7 @@ heizoelwerk24.com
 heizoil-24.de
 heizoil.com
 heizoil24.de
+heizol24.com
 heizolwerk-24.com
 heizomi.de
 heizone.de
@@ -15614,6 +15705,7 @@ holzhambach.com
 holzhandel-bauer.com
 holzhandelhensel.com
 holzhofaigner.at
+holzhofgmbh.de
 holzkerngear.com
 holzkraft.pro
 holzlagermarket.com
@@ -15621,6 +15713,7 @@ holzlangbau.de
 holzliefer.xyz
 holzliefernexpress.de
 holzlind.com
+holzmajestat.at
 holzmodello.shop
 holzmoebelkaufen.de
 holzmuller-firewood.com
@@ -15915,6 +16008,7 @@ hotelsinvienna.org
 hotelsofmenorca.com
 hotelsofnewyorkcity.net
 hotelstransfer.autos
+hoteltyrol.info
 hotelwareus.com
 hotelwhales.com
 hotgenericremedies.com
@@ -16698,6 +16792,7 @@ insolvenz.veit-kanzlei.de
 insolvenzrecht-rick.de
 insolvenzrecht-rieger.de
 insolvenzverwalter-frenzel.de
+insolvenzverwalterfrenzel.com
 inspectionk.com
 inspectiony.com
 inspirasikus.com
@@ -16748,6 +16843,7 @@ instructionsltd.com
 instrumentak.com
 instrumentbest.com
 instrumentemusic.com
+instrumentenvinyl.com
 instrumentn.com
 instrumentn.net
 instrumentnice.com
@@ -17103,6 +17199,7 @@ jacketbarbour.com
 jacketshopdeutschland.com
 jackjalkanen.com
 jackjonesbootmaker.com
+jacklouiss1792574038000.1200165.meusitehostgator.com.br
 jacksbeautyline.shop
 jackview.com
 jackwolfskinaustria.co.at
@@ -17293,6 +17390,7 @@ jeweys.com
 jfajhkpq.shop
 jfex-logistics.com
 jfitwork.com
+jfwfcrwc.shop
 jgfrqhh.top
 jggli26v.shop
 jgkittrx.shop
@@ -17451,6 +17549,7 @@ jordans-shoes.com
 jordansslovenija.com
 jordansslovenila.com
 jorgebiosca.com
+jorinde-shop.com
 josberg.de
 joseantonioaarr.com
 josefs-sport.de
@@ -18082,6 +18181,7 @@ kerzenonkeel.shop
 kerzenonkelde.shop
 kesselschlacht-erfurt.com
 kessl-teufel.at
+kessler-warenbestand.net
 kestintobiaswelpen.de
 keterhanova.myshopify.com
 ketousesh.com
@@ -18387,6 +18487,7 @@ klang-coburg.de
 klang-plan.de
 klangatem.com
 klangfluss.com
+klanghimmel.com
 klangmosaik.com
 klangplan.net
 klangvoll-events.at
@@ -18584,6 +18685,7 @@ knottenwo.shop
 knottenwollede.shop
 knowlikebuy.com
 knuddelpfoten.de
+knuff-knuff.com
 knuffeldecke.de
 knusperwelt.com
 knwex.com
@@ -18667,6 +18769,7 @@ komforteinrichter.de
 komono-uk.com
 komoot.listlngid75920.shop
 kompens.de
+kompetenzgarten.de
 kompetenzgewinn.at
 kompetenzgruppe.at
 komponentende.com
@@ -18679,6 +18782,7 @@ konrad-mode.com
 konradmode.shop
 konsolei.biz
 konsoleneugenpro24.com
+konstundspiel.com
 kontakt-wiesbaden.de
 kontaktlinsenshopping.de
 kontano.de
@@ -18769,6 +18873,7 @@ krausmode.de
 kraussmedien.de
 krauternobst.com
 kraviso.com
+krawattenstore.de
 krayadravyad.shop
 krazestore.com
 krazione.com
@@ -18821,8 +18926,10 @@ krovian.shop
 krs-musik.de
 krsmusik.de
 krtr.shop
+krueger-anwalt.net
 krueger-dirndl-outlet.shop
 krueger-dirndleu.shop
+krueger-recht.com
 kruegerfest.de
 kruegermadl.de
 kruegeroutlet.de
@@ -18882,6 +18989,8 @@ kucheshop.com
 kuchestaubverkauf.com
 kuchukov-house.com
 kucings.shop
+kuder-law.de
+kuderundpartner.de
 kudoant.top
 kudurun.com
 kue-arbeit.at
@@ -18960,6 +19069,7 @@ kurtgeigerosterreich.com
 kurtkleindienst.com
 kurvea.com
 kurz-reifenversand.com
+kuschelheim.shop
 kuscheltierede.com
 kuscheltiereteddys.com
 kuschmieder24.com
@@ -19099,6 +19209,7 @@ lahop.exportfly.baby
 lahop.goodstill.rest
 lahop.joinford.baby
 lahop.joinpull.shop
+lakeconstancehotels.com
 lakefestival.at
 lalaclothes.com
 lalalandshopde.shop
@@ -19494,6 +19605,7 @@ legeroturkiye.com
 legerouk.com
 legerowebshops.com
 legerowien.at
+legestunde.shop
 leggings-salesshop.com
 legisess.top
 legislatione.com
@@ -19660,6 +19772,7 @@ levoda.de
 levoit.co.at
 levorelio.net
 levuna.ch
+lewando24.com
 lewitznetzwerk.de
 lex-lim.com
 lexarode.com
@@ -19706,6 +19819,7 @@ lichten-berg.de
 lichtenraderfeuerwerkverkauf.shop
 lichthaeusl.de
 lichthausmiesch.com
+lichtkern.shop
 lichtnelkegardens.com
 lichtprofis.com
 lichtraumenergetik.at
@@ -19966,6 +20080,7 @@ liqnte.com
 liquidation125plos.shop
 liquidationretailer.com
 liquidationstockz.com
+liquiddeathosterreich.at
 liring.goldpool.shop
 liring.hpattack.shop
 lirunqiu.com
@@ -20158,6 +20273,7 @@ locomotivedeal.com
 locomotiveoneal.com
 locomotiveover.com
 locomotivey.com
+loctaria.com
 locyclo.shop
 lodiac.com
 lodischuhedeutschland.com
@@ -20528,6 +20644,7 @@ lululii.com
 lulumini.de
 luluonlinesale.shop
 lulutox.com
+lumaleva.de
 lumaluca.com
 lumanova.ch
 lumawerks.de
@@ -20584,6 +20701,7 @@ lushansf.com
 lushdream.de
 lusso-moda.de
 lusto.de
+lutamia.com
 luternade.shop
 lutricia-bock.de
 luuckylinen.com
@@ -20592,6 +20710,7 @@ luuva.online
 luvelle.de
 luvinity-berlin.de
 luvinshop.de
+luviragummies.com
 luvness.de
 luvona.de
 luvori.de
@@ -20705,7 +20824,6 @@ m.xtop.cc
 m3-campus.de
 m3mars.io
 ma-parapharmacie-fr.net
-ma-trousse-parfaite.com
 ma-trousse-parfaito.shop
 maaapsale.shop
 maahizon.com
@@ -20940,7 +21058,6 @@ mamanbebetendresso.shop
 mamani.at
 mamapapayad.com
 mambojamboaruba.com
-mamiblockshop.shop
 mammabump.de
 mammalo.shop
 mammotion-shopo.shop
@@ -21092,6 +21209,7 @@ markdowntoys.com
 markeat.net
 markechant.com
 markel-energie.com
+markenkofferde.com
 markenkofferdepot.com
 markenkuffer.com
 markensnowboard.com
@@ -21102,6 +21220,7 @@ market.darrowmere.com
 market.galeririva.com
 market.glenleigha.com
 market.halewick.com
+market.maveliselo.com
 market.novaris-capitallimited.ltd
 market.saverevolve.com
 market.silverbournea.com
@@ -21145,6 +21264,7 @@ marktoes.shop
 marktplatz-apo.com
 marktpro.de
 marktzauberbox.com
+markvexo-ai.com
 markvexo.at
 markvexoki.at
 marlene-wien.at
@@ -21400,6 +21520,7 @@ mcyshe.cn
 mdazler.com
 mdazoiptv.com
 mdhsiheajjkensis.com
+mdlovesm.click
 mdseller.com
 mdusershop.com
 me-fit.de
@@ -21718,6 +21839,7 @@ menikomi.com
 meniwe.xyz
 menke-bahr.com
 mennique.com
+menobalence.de
 menoutsideorder.com
 menrily.com
 mens-offer.com
@@ -22395,11 +22517,13 @@ modellbaukober.at
 modellde.com
 modelleisenbahnrabatt.com
 modelleundlandschaften.com
+modellgleis.com
 modellkeller.com
 modellsupplystore.com
 modellverkaufs.com
 modellwelt24.com
 modellwerkstatt24.com
+modellzubehor.com
 modelsrailroading.com
 modeltoys-new.com
 modeltoyssale.com
@@ -22820,6 +22944,7 @@ mpnanus.com
 mpreis-2023.myfreesites.net
 mpscamph.com
 mpso.deveri.de
+mpxnsa.shop
 mpxyju.com
 mqqso.de
 mr-lovo.shop
@@ -23057,8 +23182,10 @@ my-ne.shop
 my-pawly.com
 my-pawz.net
 my-pills.biz
+my-pro-travel.com
 my-schaschlik.shop
 my-slide.de
+my-trip-online.com
 my.euprofits.com
 my.logs-area-27.de
 my.naxinv.com
@@ -23354,6 +23481,7 @@ naturkosmetikabelmeck.com
 naturlichekoder-futter.com
 naturliches-stammholz.com
 naturlichesfeuer.shop
+naturo.space
 naturopan.shop
 naturotheko.shop
 naturstep.de
@@ -23893,6 +24021,7 @@ ninthcit.de
 nioekure.com
 niolymp.com
 niomo.shop
+niospetd.com
 nirana.de
 nirosun.at
 niruox.com
@@ -23904,6 +24033,7 @@ nitrosnowoutlet.shop
 nittogeschaft.com
 nituralelements.com
 niturehike.com
+nituvisan.com
 niustoro-shop.shop
 nivekco.com
 nivela.de
@@ -24257,6 +24387,7 @@ nupureo.shop
 nur-uhren.de
 nurioso.com
 nurkaffee.at
+nurseadvent.store
 nurseryfurnitures.com
 nursingaccessoriesstore.com
 nursingsale.store
@@ -24490,6 +24621,7 @@ offer-boxing.com
 offer-cycling.com
 offer-riding.com
 offer-swimsuit.com
+offer-v6-new.hatme.de
 offer-voguesale.com
 offer.fanyil.com
 offer.hatme.de
@@ -25495,6 +25627,7 @@ outdoorkleidungs.com
 outdoorlifekit.com
 outdoorloungefurnitures.com
 outdoormaloja.com
+outdoormonument.com
 outdoormotorcycle.com
 outdooropttop.com
 outdoorortovox.com
@@ -25837,6 +25970,7 @@ panda-life130.com
 pandaliebede.shop
 pandaliebes.shop
 pandalooshop.com
+pandaparkenat.com
 pandaparkens.com
 pandora-at.at
 pandora-deutschland.de
@@ -25859,6 +25993,7 @@ panradee.com
 panscontainers.com
 pansycase.com
 panteergroupo.shop
+pantinoshop.com
 pantoffelnonline.com
 pantolettenprada.de
 pants2.spring4sale.com
@@ -26337,6 +26472,7 @@ pfotegws.de
 pfoten-traum.com
 pfotendepot.com
 pfotenfans.com
+pfotenglanz.shop
 pfotenkomfort.com
 pfotenkumpols.shop
 pfotenlovo.shop
@@ -26676,6 +26812,7 @@ plibean.com
 pliea.com
 pliken.com
 plingaya.top
+plintsarepurple.com
 plontosanus.shop
 plorian.top
 ploryday.com
@@ -26696,6 +26833,7 @@ plusairsoft.com
 plusamiapparel.com
 plusapparelvogue.com
 pluscurtain.com
+plusdirect24.com
 plusev.shop
 plusfighting.com
 plusfootwearus.com
@@ -26722,6 +26860,7 @@ plususvogue.com
 plususwomen.com
 plutogdx.com
 pluvior.top
+plydarfisa.com
 plz-versand.de
 pm365.ga
 pm365.tk
@@ -26796,6 +26935,7 @@ polene-paris.at
 polene-shop.com
 polene.at
 polene.co.at
+poleneat-at.com
 poleneat.cc
 poleneoutlet.de
 poleneparis-deutschland.com
@@ -26828,6 +26968,7 @@ polskashop24.shop
 polster-franz.at
 polster-franz.de
 polsterei-daniels.de
+polstersofa.com
 polsterzubehor.com
 polwestos.at
 polymerd.com
@@ -26916,6 +27057,7 @@ porlabs.com
 portablecoolerpro.com
 portal.digital-dgigmbh.de
 portal.mybeautyplans.com
+portal.techconsultingmunich.net
 portalnetserver.com
 portalray.com
 portaqua.shop
@@ -27036,6 +27178,7 @@ preishaide.de
 preisrausch24.de
 preisschlager-berlin.de
 preiswertoutdoor.com
+preiswohnen.com
 prelox-guenstiger.de
 premershop.com
 premiercarry.com
@@ -27082,6 +27225,7 @@ presencek.com
 presentandpaper.shop
 presentlye.com
 presentlyk.com
+presentsaler.com
 presfortake.com
 presiond.com
 preslimucede.net
@@ -27234,6 +27378,7 @@ productswear.com
 producttophome.com
 producttoys.com
 productvoguenew.com
+produktinsel.com
 produktretter.at
 produktretter.com
 produktretter.org
@@ -27471,6 +27616,7 @@ pullcamin.com
 pulleysswivelsshop.com
 pullible.top
 pullovercardigan.com
+pullupfitlab.com
 pulse-estate.com
 pulsequity.com
 pulsero.shop
@@ -27514,6 +27660,7 @@ pureglowde.com
 pureherbnutri.com
 purekicks.de
 pureleide.shop
+pureleis.com
 purelynutrient.com
 purelywhitedeluxe.com
 puremotionedge.com
@@ -27634,6 +27781,7 @@ qplatanic.com
 qpqaz.com
 qq339.com
 qqffttk.top
+qqmmhixu.shop
 qqqzzzfff.shop
 qqyxygag.shop
 qranls.com
@@ -27866,6 +28014,7 @@ radiortn.de
 radiotradeus.com
 radioustrendy.com
 radiusor.com
+radlerfrau.com
 radmarkt-schaeler.de
 radonsale.com
 radrudel.de
@@ -28012,6 +28161,7 @@ rave-atelier.com
 ravella-dortmund.de
 ravenciax.shop
 ravenprombagsoutlet2021.com
+ravinlo.shop
 ravishingcosmetology.com
 rawtop.foodarray.shop
 rawtop.morepush.shop
@@ -28351,6 +28501,7 @@ reifenhandel-zimmer.com
 reifenivo.de
 reifenruhmann.com
 reifensverkauf.com
+reifenvaro.com
 reifenversand-abel.shop
 reifenversand-avon.com
 reifenversand-baur.com
@@ -28415,6 +28566,7 @@ reinhardprinz.at
 reinholdrasenmaher.com
 reinholzexpress.com
 reinigung-experten.at
+reinigungcampbad.com
 reinigungstrauss.de
 reinigungszubehor.com
 reinirkens-handel.de
@@ -28450,8 +28602,10 @@ reiterbrennholz.com
 reiterhof-geidner.de
 reiterrabatt.de
 reiterstueberl.net
+reitsport-online.com
 reittrendstore.com
 rejanerosenberger.shop
+rekuria.com
 related-ag.com
 relationshipi.com
 relativitye.com
@@ -28543,6 +28697,7 @@ reproccial.com
 reproduction.store
 repsberlin.com
 repsfuse.com
+repsgermany.com
 reptileagent.at
 repuhren.de
 rerems.com
@@ -29068,6 +29223,7 @@ rosariacaminita.com
 rosascarcella.com
 rosasommer.com
 rosch-maschinenhandel.com
+roseandrobb.com
 roseleven.com
 roseliapet.shop
 roselinlin.com
@@ -29206,6 +29362,7 @@ rubyfo.com
 rubyglobalinvest.com
 rubyrin.com
 ruchyleifer.com
+ruckenmeister.com
 ruckgabe.heidi-mode.de
 ruckgabe.wwmode.de
 rucknrubs.com
@@ -29388,6 +29545,7 @@ sabosmycken.se
 sabrinapari.com
 sac-chat.com
 sachinandbabde.shop
+sachsenpelletgmbh.de
 sachverstaendiger-flohr.de
 sackundpack-de.com
 saclevershop.com
@@ -29727,6 +29885,7 @@ sandalenhausschuhe.com
 sandalo.shop
 sandals.spring4sale.com
 sandalssshop.com
+sandalwelt.com
 sandandfiro.shop
 sandaphie.com
 sandarthome.com
@@ -29961,6 +30120,7 @@ scheudeco.com
 schickercamping.com
 schickort.de
 schiessbedarf.com
+schiesssportdirekt.shop
 schiffbootsteile.com
 schiffbox.com
 schildbaum-gartencenter.de
@@ -30221,6 +30381,7 @@ scoomo.at
 scooterboardwelt.com
 scooterduck.de
 scootermaniapro.com
+scooterzulassung.com
 scootmax.de
 scopesaccessories.com
 scorecope.com
@@ -30275,6 +30436,7 @@ sealorderus.com
 seapolj.com
 sears-de.com
 seashepherdstore.shop
+seashepherdstyle.shop
 seasonalhalloween.com
 seasonsay.com
 seatakus.com
@@ -30448,6 +30610,7 @@ sensuawear.com
 sentenceeat.online
 senthiln.top
 sentimentw.com
+sentineldome.inc
 sentis.club
 senzza.de
 seoeeo.com
@@ -30786,6 +30949,7 @@ shop.deveri.de
 shop.drcherylkam.com
 shop.eibos3d.com
 shop.espruino.com
+shop.femmelife.de
 shop.freerus.live
 shop.gertab.de
 shop.gjiidc.top
@@ -31504,6 +31668,7 @@ smartphonepartner.com
 smartphonepeak.lunakebe.com
 smartplantivy.com
 smartplayground.de
+smartregler.com
 smartsolve.ai
 smartsomeca.com
 smartstoy.shop
@@ -31736,6 +31901,7 @@ soleo-deal.de
 soleode.shop
 solern.top
 solewhoo.com
+solgarag.com
 solictedbyjule.shop
 solid-transport.eu
 solidarity-finanzierung.com
@@ -32024,6 +32190,7 @@ spielzeugsde.com
 spielzeugserie.com
 spielzeugsport.com
 spiilispezi.com
+spikeanalysispointers.com
 spikonig.de
 spilavizer.com
 spileotop.com
@@ -32418,6 +32585,7 @@ steroide360.com
 steroidspharmastore.com
 steroidsport.com
 stetsonosterreich.com
+steuben-gmbh.de
 stevemaddenosterreich.com
 stevemaddenwien.at
 stevenjenks.com
@@ -32998,7 +33166,9 @@ sunteko.shop
 suntonaal.com
 sunuyles.com
 sunzapatos.es
+suoxfsfz.shop
 supavero.com
+super-biss.de
 super-discount-farma.com
 super-hair.at
 super-pharm-fr.net
@@ -33219,6 +33389,7 @@ swarovskiclub.myshoplaza.com
 swarovskioutlet.shop
 swarovskivip.shop
 swatchaustria.at
+swatchs-outlet.de
 swatchshopping.com
 sweatjacken-onsale.com
 sweatshirtpopularshop.com
@@ -33637,6 +33808,7 @@ teesindesign.com
 teetassenstore.com
 teethersale.com
 teeto.de
+teetraum.shop
 teewunder.com
 tefaal.com
 tegernsee-boutique.de
@@ -33775,6 +33947,7 @@ testiqs.com
 testlibrary.com
 testmattrd.top
 testomedstore.com
+testorush.eu
 tesup.com
 tetbatmaschinen.com
 tetewelpen.com
@@ -34072,7 +34245,6 @@ thermometeronsale.com
 thermomix-restposten.de
 thermomix-vorwerk-tm7.de
 thermopain.com
-thermos.eu
 thermoscup-shop.com
 thermoshapers.de
 thermosline.com
@@ -35234,6 +35406,7 @@ trusty-eu.com
 trustytime888.io
 truthaboutyem.com
 truthgothor.shop
+trwahbld.shop
 trx-on-chain.de
 try-camping.com
 try-virium.com
@@ -35590,6 +35763,7 @@ unionsmarket.group
 uniontrade.io
 unipillz.com
 uniq-fitness24.de
+uniq-mediadigital.de
 uniqdsn.com
 uniqfautless.com
 uniqlo-osterreich.at
@@ -36183,7 +36357,6 @@ variableu.com
 variera.de
 varierfurnitureelite.com
 variety-merch.com
-varileshop.de
 variloshop.shop
 varimoda.de
 variousball.com
@@ -36366,6 +36539,7 @@ ventechatgpt.com
 ventilatoroase.myshopify.com
 ventrafx.com
 ventrary.top
+ventumlogistik.com
 ventus.energy
 venuecall.com
 venum-sale.shop
@@ -36478,6 +36652,7 @@ vesa-mode.de
 vesburst.shop
 vesicit.xyz
 vesinhhoatam.com
+vespersas.com
 vessideutschlands.com
 vessiosterreich.com
 vessiosterrelch.com
@@ -36763,13 +36938,14 @@ vitalprojekte.at
 vitalshieeld.com
 vitalversandde.com
 vitalvigoury.com
+vitalwelt-apotheken.de
 vitamin-schmiede24.de
 vitaminedirekt.com
-vitaminversand24.com
 vitaminversandonline.shop
 vitaminversands24.shop
 vitaminvirsand24.com
 vitanado.com
+vitanah.shop
 vitanourishhub.com
 vitarela.at
 vitawello.shop
@@ -36872,6 +37048,7 @@ vmeetang.com
 vmegarexs.top
 vmqnpjm.com
 vncsok.shop
+vndjuety.shop
 vnews.at
 vnlicov.com
 vnvipshop.com
@@ -37062,6 +37239,7 @@ vorwerk-de.com
 vorwerk-deutschland.de
 vorwerk-tm7.at
 vorwerk-tm7.de
+vorwerk.deals
 vorwerkhub.com
 vorysuperb.shop
 vorzeltede.com
@@ -37208,6 +37386,7 @@ waldlandshopo.shop
 waldnaht.shop
 waldnold.com
 waldorfmode.com
+waldoutdoornatur.shop
 waldundfeld.myshopify.com
 walfa.co
 walinea-grill.de
@@ -37533,7 +37712,6 @@ wegoflight.com
 wegovy-osterreich.com
 wegovymexicopharmacy.com
 weidemann-kanzlei.de
-weider.de
 weidlor-shop.shop
 weidmullertool.com
 weidner-shop.de
@@ -37602,7 +37780,6 @@ well-elimerty.net
 well-gomafber.net
 well-sufourge.net
 wellacooler.com
-wellandwell.fr
 wellaray.com
 wellawhite.com
 wellbeing24zone.com
@@ -37742,7 +37919,6 @@ westernhats.net
 westex-handell.de
 westfalenmeeris.de
 westfeldmode.de
-westhype.shop
 westic-shop.de
 westickers.com
 westiels.de
@@ -37838,6 +38014,7 @@ wieblumen.de
 wieburg-handel.de
 wiecel.com
 wiecel.com.de
+wiedemann-partner.com
 wiedemann-reifenhandel.com
 wiehenstahl.co
 wieldise.com
@@ -37956,6 +38133,7 @@ winise.xyz
 winkersy.top
 winkler-gartenhandel.de
 winkler-modehaus.de
+winkler-sauer.de
 winklers-handel.de
 winmauvip.store
 winteasm.com
@@ -37991,6 +38169,7 @@ wisdombuyo.com
 wise-carrytrucks.com
 wisecapitalx.com
 wiselux.co
+wisentkamm.com
 wisereading.store
 wisevests.com
 wisewealth.ai
@@ -38317,6 +38496,7 @@ wundershark.de
 wunderwild.de
 wunderwunsches.shop
 wundtopermix.com
+wunora.de
 wunschaben.de
 wunschau.de
 wunschfans.de
@@ -38526,6 +38706,7 @@ xsanbene.shop
 xsanrashop.top
 xsbcje.solidcourt.shop
 xscinotic.com
+xsdcmnet.com
 xseipnn.shop
 xsltkprx.shop
 xsmartlogisticservices.com
@@ -38956,6 +39137,7 @@ zenova-shop.de
 zenovaa.store
 zenpurslepo.shop
 zenspacetrade.com
+zentallwell.com
 zentempel.com
 zenther.shop
 zentiv.de
@@ -39015,6 +39197,7 @@ zifuliangm.com
 zigaretten-bestellen.net
 zigaretten-polen.com
 zigarrendepotdepot.com
+zigarreneck.shop
 zigarreshop.de
 zigber.com
 ziggshop.com
@@ -39182,6 +39365,7 @@ zurbrueggende.com
 zureblue.com
 zureonglobal.com
 zurichregionblick.com
+zurron.shop
 zurusten.com
 zusellmk.click
 zuverlassigerkredit.com
